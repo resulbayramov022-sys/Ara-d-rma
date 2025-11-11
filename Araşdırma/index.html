@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Araşdırma paneli</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+      
+    </style>
+</head>
+<body>
+     <div class="container">
+        <div class="top-controls">
+            <div class="control-group">
+                <button class="lang-btn active" onclick="setLanguage('az')" data-lang="az">AZE</button>
+                <button class="lang-btn" onclick="setLanguage('tr')" data-lang="tr">TR</button>
+                <button class="lang-btn" onclick="setLanguage('en')" data-lang="en">ENG</button>
+            </div>
+            <div class="control-group">
+                <button class="theme-toggle" onclick="toggleTheme()">
+                    <span id="themeIcon">🌙</span>
+                </button>
+                <button class="about-btn" onclick="openModal()">
+                    <span>ℹ️</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="header">
+            <div class="header-icon">📊</div>
+            <h1 id="headerTitle">Araşdırma Paneli</h1>
+            <p id="headerSubtitle"> Güncələnib 11.11.2025</p>
+        </div>
+
+        <div class="time-buttons">
+            <button class="time-btn active" onclick="showStats(0)"><span>8:00-10:00</span></button>
+            <button class="time-btn" onclick="showStats(1)"><span>12:00-14:00</span></button>
+            <button class="time-btn" onclick="showStats(2)"><span>17:00-19:00</span></button>
+        </div>
+
+        <div class="stats-container" id="statsContainer">
+            <div class="stat-card entry">
+                <div class="stat-icon">👥</div>
+                <div class="stat-title" id="entryTitle">Daxil olanlar</div>
+                <div class="stat-number" id="daxilNumber">309</div>
+                <div class="stat-text" id="daxilText">309 nəfər daxil olublar</div>
+            </div>
+
+            <div class="stat-card exit">
+                <div class="stat-icon">🚪</div>
+                <div class="stat-title" id="exitTitle">Çıxanlar</div>
+                <div class="stat-number" id="cixanNumber">193</div>
+                <div class="stat-text" id="cixanText">193 nəfər çıxıb</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="aboutModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">×</button>
+            <div class="modal-icon">👨‍💻</div>
+            <h2 id="modalTitle">Haqqında</h2>
+            <p id="modalCreator">Rəsul Bayramov</p>
+            <p id="modalText">Tərəfindən düzəldilib</p>
+        </div>
+    </div>
+ <script src="script.js"></script>
+</body>
+</html>
